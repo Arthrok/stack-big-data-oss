@@ -52,7 +52,7 @@ services:
     restart: "no"
 
   trino:
-    image: trinodb/trino:479
+    image: trinodb/trino:472
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-airflow}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-airflow}
